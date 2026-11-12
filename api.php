@@ -194,7 +194,7 @@ function getCpuInfo(): array {
 function getMemoryInfo(): array {
     global $IS_LINUX;
     
-    $total = $free = $buffers = $cached = $available = $swapTotal = $swapUsed = 0;
+    $total = $used = $free = $buffers = $cached = $available = $swapTotal = $swapUsed = 0;
     
     if ($IS_LINUX) {
         // 使用 free 命令更可靠
